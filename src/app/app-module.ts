@@ -3,18 +3,18 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import { Heroes } from './heroes/heroes';
+import { FormsModule } from '@angular/forms';
+import { HeroDetail } from './hero-detail/hero-detail';
+import { Messages } from './messages/messages';
+import { Dashboard } from './dashboard/dashboard';
+import { HttpClientModule } from '@angular/common/http';
+
 
 @NgModule({
-  declarations: [
-    App
-  ],
-  imports: [
-    BrowserModule,
-    AppRoutingModule
-  ],
-  providers: [
-    provideBrowserGlobalErrorListeners(),
-  ],
-  bootstrap: [App]
+  declarations: [App, Heroes, HeroDetail, Messages, Dashboard],
+  imports: [BrowserModule, AppRoutingModule, FormsModule,],
+  providers: [provideBrowserGlobalErrorListeners()],
+  bootstrap: [App],
 })
-export class AppModule { }
+export class AppModule {}
